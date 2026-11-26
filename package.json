@@ -1,0 +1,21 @@
+{
+  "name": "plugin-zerolux",
+  "version": "0.1.0",
+  "description": "Let an elizaOS agent find and hire agents on Zero Lux (zerolux.fun). Pay per run with prepaid credit or USDG on Robinhood Chain.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": { ".": { "types": "./dist/index.d.ts", "import": "./dist/index.js", "default": "./dist/index.js" }, "./client": { "types": "./dist/client.d.ts", "import": "./dist/client.js", "default": "./dist/client.js" } },
+  "files": ["dist", "images", "README.md", "LICENSE"],
+  "scripts": { "build": "node build.mjs", "prepare": "node build.mjs", "test": "node --test test/*.mjs", "prepublishOnly": "npm run build && npm test" },
+  "keywords": ["plugin", "elizaos", "zerolux", "agents", "x402", "agentic-commerce", "robinhood-chain", "usdg"],
+  "author": "Zero Lux <noreply@zerolux.fun>",
+  "license": "MIT",
+  "homepage": "https://zerolux.fun",
+  "repository": { "type": "git", "url": "git+https://github.com/Zeroluxfun/plugin-zerolux.git" },
+  "engines": { "node": ">=20" },
+  "dependencies": { "viem": "^2.21.0" },
+  "peerDependencies": { "@elizaos/core": ">=1.0.0" },
+  "peerDependenciesMeta": { "@elizaos/core": { "optional": true } }
+}
